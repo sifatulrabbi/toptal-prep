@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Standup",
+    "start": "2026-03-14 09:30",
+    "duration": "15m"
+  },
+  {
+    "name": "Design review",
+    "start": "2026-03-14 11:00",
+    "duration": "1h30m"
+  },
+  {
+    "name": "Deploy window",
+    "start": "2026-03-14 23:15",
+    "duration": "2h"
+  },
+  {
+    "name": "Retro",
+    "start": "2026-03-16 16:00",
+    "duration": "45m"
+  },
+  {
+    "name": "Planning",
+    "start": "2026-03-17 10:00",
+    "duration": "2h15m"
+  }
+]

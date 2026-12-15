@@ -1,0 +1,17 @@
+{"ts":"2026-12-01T08:00:01Z","level":"info","msg":"server started"}
+{"ts":"2026-12-01T08:00:05Z","level":"info","msg":"connected to db"}
+{"ts":"2026-12-01T08:02:11Z","level":"warn","msg":"slow query","ms":812}
+{"ts":"2026-12-01T08:03:40Z","level":"error","msg":"payment gateway timeout"}
+
+{"ts":"2026-12-01T08:04:02Z","level":"info","msg":"retry scheduled"}
+{"ts":"2026-12-01T08:04:09Z","level":"info","msg":"retry ok"
+{"ts":"2026-12-01T08:10:00Z","level":"debug","msg":"cache warm"}
+{"ts":"2026-12-01T08:15:27Z","level":"warn","msg":"disk at 81%"}
+not json at all
+{"ts":"2026-12-01T08:20:00Z","level":"ERROR","msg":"upstream 502"}
+{"ts":"2026-12-01T08:21:13Z","level":"info","msg":"user login","user":42}
+{"ts":"2026-12-01T08:25:00Z","level":"info","msg":"user logout","user":42}
+{"ts":"2026-12-01T08:30:45Z","level":"error","msg":"nil pointer in handler"}
+{"ts":"2026-12-01T08:31:00Z","msg":"missing level"}
+{"ts":"2026-12-01T08:40:00Z","level":"warn","msg":"disk at 85%"}
+{"ts":"2026-12-01T08:45:10Z","level":"info","msg":"backup done"}

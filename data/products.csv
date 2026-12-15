@@ -1,0 +1,15 @@
+name,sku,stock,price,category
+"Hammer, 16 oz",TL-100,25,12.99,tools
+Screwdriver set,TL-101,8,24.50,tools
+Tape measure,TL-102,40,7.25,tools
+Work gloves,SF-200,abc,9.99,safety
+Safety goggles,SF-201,3,14.00,safety
+Ear plugs (50),SF-202,120,0.35,safety
+LED bulb,EL-300,60,3.49,electrical
+Extension cord,EL-301,12,N/A,electrical
+"Wire, 14 AWG (50 ft)",EL-302,5,31.75,electrical
+Paint brush,PT-400,0,4.80,paint
+Roller kit,PT-401,-4,15.20,paint
+Drop cloth,PT-402,9
+Masking tape,PT-403,75,2.10,paint
+Utility knife,TL-103,7,6.60,tools

@@ -1,0 +1,8 @@
+[
+  {"name": "Ana Lima", "email": "ana@example.com", "age": 31, "address": {"city": "Lisbon", "country": "PT"}, "newsletter": true},
+  {"name": "Bo Chen", "age": null, "address": {"city": "Taipei", "country": "TW"}, "newsletter": false},
+  {"name": "Carl Otto", "email": "carl@example.com", "address": {"country": "DE"}},
+  {"name": "Dina Rao", "email": "", "age": 45, "newsletter": true},
+  {"name": "Eve Stone", "email": "eve@example.com", "age": 0, "address": {"city": "Leeds", "country": "GB"}, "newsletter": false},
+  {"name": "Farid Aziz", "email": null, "age": 27, "address": null}
+]
