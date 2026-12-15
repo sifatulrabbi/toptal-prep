@@ -20,11 +20,15 @@ func solve(path string, stdout, stderr io.Writer) error {
 	lineIdx := 0
 	for sc.Scan() {
 		lineIdx++
+		line := strings.TrimSpace(sc.Text())
 
-		line := sc.Text()
+		if line == "" {
+			continue
+		}
+
 		num, ok := getDecimal(line)
 		if !ok {
-			if _, err = fmt.Fprintf(stderr, "line %d: %s\n", lineIdx, line); err != nil {
+			if _, err = fmt.Fprintf(stderr, "line %d: \"%s\"\n", lineIdx, line); err != nil {
 				return err
 			}
 		} else {
@@ -72,7 +76,6 @@ func solve(path string, stdout, stderr io.Writer) error {
 }
 
 func getDecimal(str string) (int, bool) {
-	str = strings.TrimSpace(str)
 	num, err := strconv.ParseInt(str, 10, 32)
 	// ignoring the range error for now
 	return int(num), err == nil
