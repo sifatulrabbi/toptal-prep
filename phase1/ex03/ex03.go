@@ -55,6 +55,7 @@ func readAndParseEmails(path string) (map[string]bool, error) {
 	if err != nil {
 		return emails, err
 	}
+	defer f.Close()
 
 	sc := bufio.NewScanner(f)
 	for sc.Scan() {
@@ -64,5 +65,5 @@ func readAndParseEmails(path string) (map[string]bool, error) {
 		}
 		emails[line] = true
 	}
-	return emails, nil
+	return emails, sc.Err()
 }
