@@ -6,10 +6,7 @@
     "year": 2011,
     "pages": 320,
     "rating": 4.2,
-    "tags": [
-      "fiction",
-      "drama"
-    ],
+    "tags": ["fiction", "drama"],
     "isbn": "978-1-4028-0001-1"
   },
   {
@@ -19,10 +16,7 @@
     "year": 2018,
     "pages": 280,
     "rating": 4.6,
-    "tags": [
-      "programming",
-      "go"
-    ],
+    "tags": ["programming", "go"],
     "isbn": "978-1-4028-0002-8"
   },
   {
@@ -32,10 +26,7 @@
     "year": 2019,
     "pages": 410,
     "rating": 3.9,
-    "tags": [
-      "fiction",
-      "scifi"
-    ]
+    "tags": ["fiction", "scifi"]
   },
   {
     "id": 4,
@@ -44,9 +35,7 @@
     "year": 2016,
     "pages": 198,
     "rating": 4.0,
-    "tags": [
-      "travel"
-    ],
+    "tags": ["travel"],
     "isbn": "978-1-4028-0004-2"
   },
   {
@@ -56,11 +45,7 @@
     "year": 2021,
     "pages": 350,
     "rating": 4.8,
-    "tags": [
-      "programming",
-      "go",
-      "concurrency"
-    ],
+    "tags": ["programming", "go", "concurrency"],
     "isbn": "978-1-4028-0005-9"
   },
   {
@@ -70,9 +55,7 @@
     "year": 2015,
     "pages": 240,
     "rating": 4.1,
-    "tags": [
-      "programming"
-    ]
+    "tags": ["programming"]
   },
   {
     "id": 7,
@@ -81,9 +64,7 @@
     "year": 2009,
     "pages": 290,
     "rating": 3.5,
-    "tags": [
-      "fiction"
-    ],
+    "tags": ["fiction"],
     "isbn": "978-1-4028-0007-3"
   },
   {
@@ -93,10 +74,7 @@
     "year": 2020,
     "pages": 222,
     "rating": 4.4,
-    "tags": [
-      "writing",
-      "essays"
-    ],
+    "tags": ["writing", "essays"],
     "isbn": "978-1-4028-0008-0"
   },
   {
@@ -106,10 +84,7 @@
     "year": 2016,
     "pages": 305,
     "rating": 4.5,
-    "tags": [
-      "fiction",
-      "drama"
-    ],
+    "tags": ["fiction", "drama"],
     "isbn": "978-1-4028-0009-7"
   },
   {
@@ -119,9 +94,7 @@
     "year": 2022,
     "pages": 180,
     "rating": 4.3,
-    "tags": [
-      "cooking"
-    ]
+    "tags": ["cooking"]
   },
   {
     "id": 11,
@@ -130,10 +103,7 @@
     "year": 2017,
     "pages": 330,
     "rating": 4.0,
-    "tags": [
-      "programming",
-      "databases"
-    ],
+    "tags": ["programming", "databases"],
     "isbn": "978-1-4028-0011-0"
   },
   {
@@ -143,10 +113,7 @@
     "year": 1998,
     "pages": 260,
     "rating": 3.8,
-    "tags": [
-      "travel",
-      "essays"
-    ],
+    "tags": ["travel", "essays"],
     "isbn": "978-1-4028-0012-7"
   }
 ]
