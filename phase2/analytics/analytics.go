@@ -10,18 +10,6 @@ import (
 	"time"
 )
 
-/*
-{
-  "id": "ORD-00042",
-  "customer": {"id": "C-017", "name": "Lena Fischer", "country": "DE"},
-  "status": "completed",
-  "created_at": "2026-08-14T09:21:07+01:00",
-  "items": [{"sku": "SKU-104", "name": "Monitor stand", "qty": 2, "unit_price_cents": 4599}],
-  "shipping_cents": 499,
-  "coupon": null
-}
-*/
-
 var Data []Order
 
 type Order struct {
