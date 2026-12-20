@@ -92,6 +92,10 @@ func main() {
 	duplicates := len(Data) - len(data)
 	Data = data
 
+	slices.SortFunc(Data, func(a, b Order) int {
+		return a.CreatedAt.Compare(b.CreatedAt)
+	})
+
 	var report Report
 
 	report.Summary = Summary{
@@ -137,7 +141,7 @@ func main() {
 		if lastOrderDate, ok := lastOrderByCustomer[o.Customer.ID]; ok {
 			var diff time.Duration
 			if o.CreatedAt.Before(*lastOrderDate) {
-				diff = (*lastOrderDate).Sub(o.CreatedAt)
+				diff = lastOrderDate.Sub(o.CreatedAt)
 			} else {
 				diff = o.CreatedAt.Sub(*lastOrderDate)
 			}
@@ -162,7 +166,7 @@ func main() {
 		customerRevenueMap[o.Customer.ID].RevenueCents += orderRevenue
 
 		// orders by month -- monthly revenue
-		month := o.CreatedAt.Format("2006-01")
+		month := o.CreatedAt.UTC().Format("2006-01")
 		if _, ok := ordersByMonth[month]; !ok {
 			ordersByMonth[month] = &MonthlyRevenue{month, 0, 0}
 		}
@@ -184,9 +188,13 @@ func main() {
 		report.TopCustomers = append(report.TopCustomers, *v)
 	}
 	slices.SortFunc(report.TopCustomers, func(a, b TopCustomer) int {
-		return cmp.Compare(b.RevenueCents, a.RevenueCents)
+		c := cmp.Compare(b.RevenueCents, a.RevenueCents)
+		if c == 0 {
+			c = cmp.Compare(a.CustomerID, b.CustomerID)
+		}
+		return c
 	})
-	report.TopCustomers = report.TopCustomers[:10] // WARN: could fail
+	report.TopCustomers = report.TopCustomers[:min(len(report.TopCustomers), 10)]
 
 	for _, v := range ordersByMonth {
 		report.MonthlyRevenue = append(report.MonthlyRevenue, *v)
@@ -199,14 +207,18 @@ func main() {
 		report.TopSKUs = append(report.TopSKUs, *v)
 	}
 	slices.SortFunc(report.TopSKUs, func(a, b TopSKU) int {
-		return cmp.Compare(b.Units, a.Units)
+		c := cmp.Compare(b.Units, a.Units)
+		if c == 0 {
+			c = cmp.Compare(a.SKU, b.SKU)
+		}
+		return c
 	})
-	report.TopSKUs = report.TopSKUs[:5]
+	report.TopSKUs = report.TopSKUs[:min(len(report.TopSKUs), 5)]
 
 	// report export
 	b, err := json.Marshal(report)
 	checkAndFail(err, "Failed to marshal report data!")
-	checkAndFail(os.WriteFile("./reports.json", b, 0o644))
+	checkAndFail(os.WriteFile("./report.json", b, 0o644))
 }
 
 func LoadData() {
