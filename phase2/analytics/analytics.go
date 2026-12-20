@@ -101,6 +101,8 @@ func main() {
 	}
 
 	customerRevenueMap := map[string]*TopCustomer{}
+	lastOrderByCustomer := map[string]*time.Time{}
+	repeatBuyer := map[string]*RepeatBuyer{}
 	ordersByMonth := map[string]*MonthlyRevenue{}
 	topSKUs := map[string]*TopSKU{}
 
@@ -131,6 +133,28 @@ func main() {
 
 		// top buyers and repeated buyers
 		o.Customer.ID = strings.ToUpper(strings.TrimSpace(o.Customer.ID))
+
+		if lastOrderDate, ok := lastOrderByCustomer[o.Customer.ID]; ok {
+			var diff time.Duration
+			if o.CreatedAt.Before(*lastOrderDate) {
+				diff = (*lastOrderDate).Sub(o.CreatedAt)
+			} else {
+				diff = o.CreatedAt.Sub(*lastOrderDate)
+			}
+			diffInt := int(diff.Abs().Hours())
+			if diffInt <= 168 {
+				if _, ok := repeatBuyer[o.Customer.ID]; !ok {
+					repeatBuyer[o.Customer.ID] = &RepeatBuyer{
+						o.Customer.ID, o.Customer.Name, 0, diffInt,
+					}
+				}
+				if repeatBuyer[o.Customer.ID].ShortestGapHours > diffInt {
+					repeatBuyer[o.Customer.ID].ShortestGapHours = diffInt
+				}
+			}
+		}
+		lastOrderByCustomer[o.Customer.ID] = &o.CreatedAt
+
 		if _, ok := customerRevenueMap[o.Customer.ID]; !ok {
 			customerRevenueMap[o.Customer.ID] = &TopCustomer{o.Customer.ID, o.Customer.Name, 0, 0}
 		}
@@ -147,22 +171,22 @@ func main() {
 
 	}
 
+	for _, v := range repeatBuyer {
+		c := customerRevenueMap[v.CustomerID]
+		repeatBuyer[v.CustomerID].CompletedOrders = c.Orders
+		report.RepeatBuyers = append(report.RepeatBuyers, *v)
+	}
+	slices.SortFunc(report.RepeatBuyers, func(a, b RepeatBuyer) int {
+		return strings.Compare(a.CustomerID, b.CustomerID)
+	})
+
 	for _, v := range customerRevenueMap {
 		report.TopCustomers = append(report.TopCustomers, *v)
-		if v.Orders >= 2 {
-			report.RepeatBuyers = append(report.RepeatBuyers,
-				RepeatBuyer{v.CustomerID, v.Name, v.Orders, 0})
-		}
 	}
 	slices.SortFunc(report.TopCustomers, func(a, b TopCustomer) int {
 		return cmp.Compare(b.RevenueCents, a.RevenueCents)
 	})
 	report.TopCustomers = report.TopCustomers[:10] // WARN: could fail
-
-	slices.SortFunc(report.RepeatBuyers, func(a, b RepeatBuyer) int {
-		return strings.Compare(a.CustomerID, b.CustomerID)
-	})
-	// TODO: `repeat_buyers[n].shortest_gap_hours` is not implemented
 
 	for _, v := range ordersByMonth {
 		report.MonthlyRevenue = append(report.MonthlyRevenue, *v)
