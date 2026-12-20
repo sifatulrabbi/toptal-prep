@@ -1,0 +1,254 @@
+[
+  {
+    "sku": "TL-101",
+    "name": "Claw hammer",
+    "category": "tools",
+    "price_cents": 2600,
+    "active": true
+  },
+  {
+    "sku": "TL-102",
+    "name": "Screwdriver set",
+    "category": "tools",
+    "price_cents": 4357,
+    "active": true
+  },
+  {
+    "sku": "TL-103",
+    "name": "Tape measure",
+    "category": "tools",
+    "price_cents": 5054,
+    "active": true
+  },
+  {
+    "sku": "TL-104",
+    "name": "Utility knife",
+    "category": "tools",
+    "price_cents": 4744,
+    "active": true
+  },
+  {
+    "sku": "TL-105",
+    "name": "Spirit level",
+    "category": "tools",
+    "price_cents": 5687,
+    "active": false
+  },
+  {
+    "sku": "TL-106",
+    "name": "Hand saw",
+    "category": "tools",
+    "price_cents": 7854,
+    "active": true
+  },
+  {
+    "sku": "TL-107",
+    "name": "Pliers",
+    "category": "tools",
+    "price_cents": 4964,
+    "active": true
+  },
+  {
+    "sku": "TL-108",
+    "name": "Socket set",
+    "category": "tools",
+    "price_cents": 7854,
+    "active": true
+  },
+  {
+    "sku": "EL-101",
+    "name": "LED bulb",
+    "category": "electrical",
+    "price_cents": 8890,
+    "active": true
+  },
+  {
+    "sku": "EL-102",
+    "name": "Extension cord",
+    "category": "electrical",
+    "price_cents": 5888,
+    "active": true
+  },
+  {
+    "sku": "EL-103",
+    "name": "Wire reel",
+    "category": "electrical",
+    "price_cents": 1140,
+    "active": true
+  },
+  {
+    "sku": "EL-104",
+    "name": "Wall socket",
+    "category": "electrical",
+    "price_cents": 6814,
+    "active": true
+  },
+  {
+    "sku": "EL-105",
+    "name": "Cable ties",
+    "category": "electrical",
+    "price_cents": 6774,
+    "active": true
+  },
+  {
+    "sku": "EL-106",
+    "name": "Junction box",
+    "category": "electrical",
+    "price_cents": 8924,
+    "active": true
+  },
+  {
+    "sku": "EL-107",
+    "name": "Voltage tester",
+    "category": "electrical",
+    "price_cents": 1774,
+    "active": true
+  },
+  {
+    "sku": "PT-101",
+    "name": "Paint brush",
+    "category": "paint",
+    "price_cents": 5611,
+    "active": true
+  },
+  {
+    "sku": "PT-102",
+    "name": "Roller kit",
+    "category": "paint",
+    "price_cents": 7630,
+    "active": true
+  },
+  {
+    "sku": "PT-103",
+    "name": "Drop cloth",
+    "category": "paint",
+    "price_cents": 4232,
+    "active": true
+  },
+  {
+    "sku": "PT-104",
+    "name": "Masking tape",
+    "category": "paint",
+    "price_cents": 2140,
+    "active": true
+  },
+  {
+    "sku": "PT-105",
+    "name": "Primer 1L",
+    "category": "paint",
+    "price_cents": 475,
+    "active": true
+  },
+  {
+    "sku": "PT-106",
+    "name": "Sandpaper pack",
+    "category": "paint",
+    "price_cents": 4999,
+    "active": true
+  },
+  {
+    "sku": "PT-107",
+    "name": "Paint tray",
+    "category": "paint",
+    "price_cents": 4743,
+    "active": true
+  },
+  {
+    "sku": "SF-101",
+    "name": "Work gloves",
+    "category": "safety",
+    "price_cents": 2503,
+    "active": true
+  },
+  {
+    "sku": "SF-102",
+    "name": "Safety goggles",
+    "category": "safety",
+    "price_cents": 3639,
+    "active": true
+  },
+  {
+    "sku": "SF-103",
+    "name": "Ear plugs",
+    "category": "safety",
+    "price_cents": 2148,
+    "active": false
+  },
+  {
+    "sku": "SF-104",
+    "name": "Dust mask",
+    "category": "safety",
+    "price_cents": 7218,
+    "active": false
+  },
+  {
+    "sku": "SF-105",
+    "name": "Hard hat",
+    "category": "safety",
+    "price_cents": 8764,
+    "active": true
+  },
+  {
+    "sku": "SF-106",
+    "name": "Knee pads",
+    "category": "safety",
+    "price_cents": 4587,
+    "active": false
+  },
+  {
+    "sku": "SF-107",
+    "name": "Hi-vis vest",
+    "category": "safety",
+    "price_cents": 1020,
+    "active": true
+  },
+  {
+    "sku": "GD-101",
+    "name": "Hand trowel",
+    "category": "garden",
+    "price_cents": 6408,
+    "active": true
+  },
+  {
+    "sku": "GD-102",
+    "name": "Pruning shears",
+    "category": "garden",
+    "price_cents": 5059,
+    "active": true
+  },
+  {
+    "sku": "GD-103",
+    "name": "Garden hose",
+    "category": "garden",
+    "price_cents": 4920,
+    "active": true
+  },
+  {
+    "sku": "GD-104",
+    "name": "Watering can",
+    "category": "garden",
+    "price_cents": 5259,
+    "active": true
+  },
+  {
+    "sku": "GD-105",
+    "name": "Rake",
+    "category": "garden",
+    "price_cents": 4189,
+    "active": true
+  },
+  {
+    "sku": "GD-106",
+    "name": "Plant ties",
+    "category": "garden",
+    "price_cents": 6142,
+    "active": true
+  },
+  {
+    "sku": "GD-107",
+    "name": "Seed tray",
+    "category": "garden",
+    "price_cents": 3183,
+    "active": false
+  }
+]

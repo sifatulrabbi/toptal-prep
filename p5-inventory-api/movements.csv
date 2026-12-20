@@ -1,0 +1,398 @@
+sku,type,qty,at,note
+SF-102,out,27,2026-11-11T19:53:00Z,store sale
+PT-104,out,7,2026-11-02T23:52:00Z,web order
+GD-106,out,2,2026-11-10T06:57:00Z,store sale
+EL-101,in,57,2026-11-03T06:01:00Z,"return, undamaged"
+PT-101,in,55,2026-11-06T18:03:00Z,supplier delivery
+GD-106,out,8,2026-11-06T19:07:00Z,"bulk order, invoiced"
+TL-105,in,53,2026-11-04T14:55:00Z,restock
+GD-103,out,1,2026-11-15T05:29:00Z,web order
+EL-102,in,35,2026-11-11T13:12:00Z,restock
+PT-105,out,15,2026-11-15T22:40:00Z,web order
+PT-104,out,36,2026-11-07T04:56:00Z,store sale
+PT-105,out,34,2026-11-04T00:16:00Z,store sale
+PT-107,Out,2,2026-11-08T23:06:00Z,"bulk order, invoiced"
+PT-102,out,22,2026-11-02T00:44:00Z,web order
+TL-104,Adjust,-3,2026-11-13T05:19:00Z,stock count correction
+SF-106,out,27,2026-11-08T01:18:00Z,"bulk order, invoiced"
+PT-106,in,49,2026-11-15T00:12:00Z,restock
+PT-106,out,34,2026-11-07T00:25:00Z,store sale
+EL-101,out,17,2026-11-09T08:10:00Z,web order
+EL-106,out,2,2026-11-04T00:36:00Z,web order
+GD-104,in,33,2026-11-02T09:14:00Z,"return, undamaged"
+TL-105,out,17,2026-11-10T16:38:00Z,store sale
+TL-107,out,7,2026-11-04T13:50:00Z,"bulk order, invoiced"
+TL-103,out,178,2026-11-10T15:18:00Z,clearance
+TL-108,OUT,34,2026-11-02T14:22:00Z,"bulk order, invoiced"
+GD-101,In,23,2026-11-10T19:50:00Z,restock
+GD-107,out,26,2026-11-16T15:32:00Z,web order
+EL-105,in,134,2026-11-01T05:04:00Z,initial stock
+SF-103,in,130,2026-11-01T02:38:00Z,initial stock
+SF-103,out,26,2026-11-13T08:41:00Z,store sale
+PT-103,out,4,2026-11-11T12:04:00Z,"bulk order, invoiced"
+EL-103,in,112,2026-11-01T00:30:00Z,initial stock
+GD-104,out,31,2026-11-11T10:22:00Z,web order
+EL-101,out,22,2026-11-11T23:37:00Z,store sale
+TL-102,in,165,2026-11-01T01:55:00Z,initial stock
+PT-105,out,-1,2026-11-10T00:00:00Z,negative out
+EL-103,adjust,-3,2026-11-08T15:41:00Z,stock count correction
+EL-106,in,27,2026-11-01T00:59:00Z,initial stock
+PT-103,out,32,2026-11-13T17:26:00Z,store sale
+PT-104,in,50,2026-11-09T09:36:00Z,restock
+GD-101,IN,21,2026-11-09T18:30:00Z,"return, undamaged"
+PT-106,IN,46,2026-11-06T01:10:00Z,"return, undamaged"
+PT-106,out,21,2026-11-02T02:56:00Z,"bulk order, invoiced"
+GD-102,out,25,2026-11-10T11:16:00Z,web order
+TL-105,in,59,2026-11-12T16:29:00Z,restock
+TL-103,out,13,2026-11-03T09:31:00Z,web order
+GD-103,out,11,2026-11-22T22:41:00Z,web order
+EL-103,out,37,2026-11-07T08:59:00Z,web order
+SF-102,adjust,-1,2026-11-06T00:45:00Z,stock count correction
+TL-106,out,37,2026-11-06T23:54:00Z,"bulk order, invoiced"
+PT-104,out,34,2026-11-07T11:41:00Z,web order
+EL-103,out,33,2026-11-11T16:09:00Z,web order
+TL-107,in,11,2026-11-12T10:31:00Z,restock
+PT-105,in,38,2026-11-18T06:44:00Z,restock
+SF-104,in,12,2026-11-10T12:09:00Z,supplier delivery
+PT-107,in,89,2026-11-01T06:04:00Z,initial stock
+TL-104,out,20,2026-11-06T17:10:00Z,store sale
+EL-102,out,38,2026-11-06T02:09:00Z,store sale
+PT-105,out,36,2026-11-06T16:24:00Z,"bulk order, invoiced"
+EL-101,out,34,2026-11-20T09:55:00Z,web order
+EL-104,in,7,2026-11-07T08:25:00Z,restock
+GD-105,out,39,2026-11-10T05:05:00Z,web order
+GD-104,out,3,2026-11-08T10:34:00Z,web order
+PT-102,in,130,2026-11-01T03:13:00Z,initial stock
+PT-105,in,200,2026-11-01T02:33:00Z,initial stock
+PT-107,in,35,2026-11-23T05:45:00Z,restock
+PT-103,out,144,2026-11-21T16:36:00Z,clearance
+GD-105,out,24,2026-11-07T22:34:00Z,web order
+TL-108,in,132,2026-11-01T05:56:00Z,initial stock
+EL-105,out,33,2026-11-05T03:20:00Z,"bulk order, invoiced"
+TL-101,in,ten,2026-11-10T00:00:00Z,bad quantity
+EL-105,out,31,2026-11-05T19:55:00Z,"bulk order, invoiced"
+TL-101,in,115,2026-11-01T04:45:00Z,initial stock
+PT-102,in,59,2026-11-06T02:08:00Z,supplier delivery
+EL-106,in,12,2026-11-02T13:39:00Z,restock
+TL-107,out,26,2026-11-10T00:31:00Z,web order
+SF-104,out,2,2026-11-01T02:10:00Z,web order
+SF-105,adjust,-3,2026-11-05T16:32:00Z,stock count correction
+SF-106,in,198,2026-11-01T09:42:00Z,initial stock
+TL-107,adjust,-2,2026-11-14T21:26:00Z,stock count correction
+GD-102,adjust,-3,2026-11-03T09:03:00Z,stock count correction
+TL-101,in,48,2026-11-01T16:28:00Z,restock
+SF-105,out,34,2026-11-09T04:04:00Z,"bulk order, invoiced"
+TL-104,adjust,-1,2026-11-12T20:41:00Z,stock count correction
+SF-102,out,34,2026-11-14T21:12:00Z,web order
+TL-107,in,34,2026-11-07T05:57:00Z,"return, undamaged"
+TL-106,out,2,2026-11-07T14:01:00Z,web order
+TL-107,out,29,2026-11-16T03:34:00Z,store sale
+GD-106,out,4,2026-11-10T22:46:00Z,"bulk order, invoiced"
+PT-103,in,18,2026-11-01T22:39:00Z,restock
+EL-101,out,35,2026-11-15T00:55:00Z,web order
+GD-104,in,7,2026-11-11T04:10:00Z,"return, undamaged"
+GD-105,in,167,2026-11-01T03:46:00Z,initial stock
+SF-104,out,1,2026-11-03T19:04:00Z,store sale
+XX-001,in,5,2026-11-10T00:00:00Z,typo in sku
+TL-102,out,3,2026-11-11T12:24:00Z,"bulk order, invoiced"
+EL-107,out,3,2026-11-06T19:13:00Z,store sale
+EL-104,in,26,2026-11-08T21:56:00Z,restock
+GD-104,out,4,2026-11-16T11:09:00Z,store sale
+PT-102,out,38,2026-11-18T19:05:00Z,store sale
+TL-108,out,25,2026-11-05T12:06:00Z,"bulk order, invoiced"
+TL-101,out,40,2026-11-05T10:24:00Z,store sale
+GD-101,in,59,2026-11-07T00:19:00Z,supplier delivery
+PT-107,in,36,2026-11-11T10:03:00Z,"return, undamaged"
+TL-107,out,35,2026-11-18T11:09:00Z,"bulk order, invoiced"
+GD-106,in,20,2026-11-01T15:43:00Z,"return, undamaged"
+GD-106,in,6,2026-11-05T06:26:00Z,restock
+EL-105,out,7,2026-11-02T12:20:00Z,store sale
+GD-101,in,12,2026-11-09T07:03:00Z,supplier delivery
+PT-106,in,145,2026-11-01T04:09:00Z,initial stock
+TL-106,out,14,2026-11-06T06:03:00Z,web order
+TL-105,out,10,2026-11-06T05:18:00Z,"bulk order, invoiced"
+SF-107,in,40,2026-11-01T09:09:00Z,initial stock
+SF-103,out,6,2026-11-15T06:54:00Z,web order
+GD-101,in,117,2026-11-01T01:37:00Z,initial stock
+SF-103,in,57,2026-11-02T19:04:00Z,restock
+TL-104,out,23,2026-11-02T07:10:00Z,store sale
+TL-108,out,34,2026-11-06T20:52:00Z,web order
+EL-101,out,40,2026-11-14T12:08:00Z,"bulk order, invoiced"
+GD-107,out,33,2026-11-14T00:15:00Z,store sale
+TL-102,out,4,2026-11-13T11:08:00Z,store sale
+SF-102,out,36,2026-11-07T20:50:00Z,web order
+GD-102,in,123,2026-11-01T02:01:00Z,initial stock
+SF-107,out,4,2026-11-05T05:21:00Z,"bulk order, invoiced"
+GD-106,out,19,2026-11-03T11:32:00Z,"bulk order, invoiced"
+SF-107,out,3,2026-11-07T12:02:00Z,"bulk order, invoiced"
+EL-101,adjust,-2,2026-11-03T07:04:00Z,stock count correction
+TL-107,in,45,2026-11-16T20:18:00Z,supplier delivery
+EL-107,adjust,2,2026-11-09T08:51:00Z,stock count correction
+TL-108,out,3,2026-11-12T05:41:00Z,store sale
+TL-104,out,22,2026-11-05T19:27:00Z,web order
+SF-101,in,14,2026-11-05T20:31:00Z,supplier delivery
+PT-104,out,24,2026-11-07T02:34:00Z,store sale
+PT-104,out,27,2026-11-13T00:45:00Z,store sale
+EL-104,in,32,2026-11-01T07:20:00Z,initial stock
+GD-106,out,39,2026-11-03T00:25:00Z,"bulk order, invoiced"
+GD-103,in,33,2026-11-17T15:05:00Z,"return, undamaged"
+SF-102,in,53,2026-11-05T02:13:00Z,"return, undamaged"
+SF-106,out,21,2026-11-05T10:53:00Z,store sale
+TL-102,in,35,2026-11-03T09:37:00Z,supplier delivery
+SF-102,out,5,2026-11-15T12:15:00Z,store sale
+TL-106,in,98,2026-11-01T04:25:00Z,initial stock
+PT-107,out,18,2026-11-13T04:57:00Z,"bulk order, invoiced"
+EL-103,out,14,2026-11-04T17:34:00Z,web order
+PT-106,out,4,2026-11-09T03:17:00Z,web order
+PT-103,out,2,2026-11-04T04:19:00Z,"bulk order, invoiced"
+SF-102,out,26,2026-11-08T13:01:00Z,store sale
+GD-103,out,7,2026-11-03T08:26:00Z,web order
+PT-102,out,2,2026-11-05T02:44:00Z,store sale
+PT-107,out,25,2026-11-15T18:22:00Z,store sale
+EL-107,out,3,2026-11-11T20:10:00Z,"bulk order, invoiced"
+SF-103,out,143,2026-11-15T15:14:00Z,clearance
+PT-106,adjust,1,2026-11-04T06:52:00Z,stock count correction
+PT-105,out,10,2026-11-09T13:37:00Z,store sale
+TL-102,in,39,2026-11-10T23:29:00Z,restock
+TL-105,adjust,2,2026-11-08T14:34:00Z,stock count correction
+SF-103,in,46,2026-11-09T23:00:00Z,restock
+PT-107,out,10,2026-11-09T05:46:00Z,"bulk order, invoiced"
+TL-104,adjust,-3,2026-11-03T20:35:00Z,stock count correction
+EL-107,in,150,2026-11-01T03:02:00Z,initial stock
+TL-101,in,9,2026-11-07T05:42:00Z,restock
+PT-105,in,20,2026-11-06T20:37:00Z,supplier delivery
+GD-106,out,2,2026-11-14T07:30:00Z,"bulk order, invoiced"
+SF-105,out,14,2026-11-12T13:27:00Z,"bulk order, invoiced"
+SF-106,in,56,2026-11-10T00:20:00Z,supplier delivery
+TL-107,out,6,2026-11-20T21:31:00Z,store sale
+SF-104,in,35,2026-11-01T01:02:00Z,initial stock
+TL-102,adjust,1,2026-11-02T09:28:00Z,stock count correction
+TL-102,out,13,2026-11-18T16:52:00Z,"bulk order, invoiced"
+GD-103,in,11,2026-11-22T14:28:00Z,restock
+TL-107,in,29,2026-11-02T07:23:00Z,"return, undamaged"
+GD-101,out,23,2026-11-03T20:36:00Z,"bulk order, invoiced"
+PT-103,In,26,2026-11-16T01:09:00Z,supplier delivery
+SF-105,out,14,2026-11-07T13:34:00Z,store sale
+GD-105,out,6,2026-11-09T12:38:00Z,store sale
+PT-102,out,12,2026-11-15T14:03:00Z,"bulk order, invoiced"
+GD-103,out,4,2026-11-13T13:04:00Z,web order
+GD-106,out,4,2026-11-12T15:21:00Z,"bulk order, invoiced"
+SF-103,out,18,2026-11-03T01:33:00Z,"bulk order, invoiced"
+GD-104,out,4,2026-11-04T13:23:00Z,store sale
+SF-101,out,34,2026-11-06T20:51:00Z,web order
+GD-101,out,7,2026-11-02T05:36:00Z,web order
+PT-106,in,52,2026-11-12T03:23:00Z,supplier delivery
+GD-107,Out,28,2026-11-11T05:51:00Z,store sale
+SF-106,adjust,1,2026-11-06T16:47:00Z,stock count correction
+SF-105,out,7,2026-11-02T02:55:00Z,web order
+GD-107,in,59,2026-11-06T19:22:00Z,"return, undamaged"
+GD-104,out,7,2026-11-13T06:10:00Z,web order
+PT-103,out,37,2026-11-19T21:47:00Z,web order
+SF-106,ADJUST,2,2026-11-15T18:33:00Z,stock count correction
+EL-106,in,17,2026-11-07T18:31:00Z,restock
+SF-104,out,23,2026-11-01T03:47:00Z,"bulk order, invoiced"
+PT-104,in,44,2026-11-03T01:33:00Z,restock
+GD-101,out,24,2026-11-07T13:25:00Z,web order
+SF-104,out,1,2026-11-03T08:43:00Z,"bulk order, invoiced"
+PT-103,out,15,2026-11-18T02:51:00Z,"bulk order, invoiced"
+SF-102,out,39,2026-11-11T00:43:00Z,"bulk order, invoiced"
+PT-102,out,19,2026-11-06T13:42:00Z,"bulk order, invoiced"
+TL-102,in,33,2026-11-16T00:48:00Z,supplier delivery
+SF-106,out,34,2026-11-13T20:56:00Z,"bulk order, invoiced"
+GD-106,out,28,2026-11-03T22:49:00Z,store sale
+PT-105,out,18,2026-11-02T20:13:00Z,store sale
+TL-101,out,36,2026-11-08T09:31:00Z,"bulk order, invoiced"
+TL-105,out,5,2026-11-02T03:14:00Z,web order
+PT-105,out,21,2026-11-16T08:27:00Z,store sale
+GD-103,out,16,2026-11-10T22:53:00Z,store sale
+EL-101,out,16,2026-11-05T05:00:00Z,web order
+EL-104,out,28,2026-11-05T07:31:00Z,"bulk order, invoiced"
+TL-107,in,47,2026-11-12T22:12:00Z,restock
+TL-105,out,17,2026-11-17T23:50:00Z,store sale
+SF-106,out,21,2026-11-18T08:51:00Z,store sale
+PT-102,out,16,2026-11-17T21:07:00Z,store sale
+TL-104,in,19,2026-11-09T15:36:00Z,restock
+GD-103,in,41,2026-11-06T04:15:00Z,restock
+GD-102,out,32,2026-11-03T07:53:00Z,store sale
+TL-106,out,32,2026-11-06T12:51:00Z,"bulk order, invoiced"
+EL-107,out,9,2026-11-04T18:28:00Z,"bulk order, invoiced"
+SF-106,out,11,2026-11-11T09:30:00Z,web order
+PT-107,out,22,2026-11-14T05:51:00Z,web order
+PT-104,in,34,2026-11-13T22:51:00Z,"return, undamaged"
+SF-107,adjust,1,2026-11-09T15:24:00Z,stock count correction
+TL-108,out,37,2026-11-09T06:35:00Z,"bulk order, invoiced"
+TL-104,out,16,2026-11-04T08:45:00Z,"bulk order, invoiced"
+GD-102,in,40,2026-11-11T20:16:00Z,supplier delivery
+PT-105,adjust,-3,2026-11-18T11:18:00Z,stock count correction
+SF-105,in,24,2026-11-09T22:39:00Z,supplier delivery
+GD-103,out,35,2026-11-08T10:17:00Z,store sale
+SF-104,out,8,2026-11-02T09:40:00Z,web order
+SF-103,out,1,2026-11-05T05:17:00Z,web order
+EL-102,out,33,2026-11-12T12:41:00Z,"bulk order, invoiced"
+PT-102,adjust,-3,2026-11-14T04:10:00Z,stock count correction
+GD-102,in,30,2026-11-01T19:13:00Z,"return, undamaged"
+GD-101,out,30,2026-11-05T04:16:00Z,store sale
+TL-108,out,24,2026-11-10T15:00:00Z,web order
+PT-103,in,33,2026-11-03T20:23:00Z,supplier delivery
+GD-000,in,7,2026-11-10T00:00:00Z,
+SF-106,adjust,-3,2026-11-12T03:55:00Z,stock count correction
+PT-107,adjust,-2,2026-11-21T06:54:00Z,stock count correction
+TL-103,in,8,2026-11-08T13:08:00Z,supplier delivery
+TL-104,adjust,-2,2026-11-06T19:49:00Z,stock count correction
+GD-101,out,36,2026-11-14T13:38:00Z,web order
+GD-105,out,14,2026-11-05T23:56:00Z,store sale
+SF-105,in,59,2026-11-09T19:11:00Z,supplier delivery
+TL-107,in,11,2026-11-15T06:37:00Z,supplier delivery
+EL-101,out,14,2026-11-13T00:07:00Z,store sale
+PT-107,in,60,2026-11-18T06:48:00Z,restock
+EL-102,in,17,2026-11-09T01:49:00Z,supplier delivery
+PT-106,in,54,2026-11-09T06:03:00Z,"return, undamaged"
+PT-102,in,59,2026-11-11T20:21:00Z,"return, undamaged"
+TL-103,in,158,2026-11-01T06:24:00Z,initial stock
+PT-102,out,15,2026-11-07T23:29:00Z,store sale
+PT-107,out,13,2026-11-20T12:57:00Z,store sale
+TL-103,out,10,2026-11-06T19:32:00Z,"bulk order, invoiced"
+EL-103,in,14,2026-11-03T09:21:00Z,supplier delivery
+GD-104,out,8,2026-11-14T15:47:00Z,"bulk order, invoiced"
+EL-101,in,109,2026-11-01T07:33:00Z,initial stock
+TL-999,out,2,2026-11-10T00:00:00Z,unknown product
+GD-103,out,39,2026-11-05T14:24:00Z,store sale
+GD-101,out,30,2026-11-14T09:26:00Z,web order
+PT-107,in,16,2026-11-06T07:54:00Z,supplier delivery
+PT-103,out,2,2026-11-06T07:02:00Z,store sale
+SF-103,out,19,2026-11-13T17:54:00Z,store sale
+EL-101,in,58,2026-11-11T00:21:00Z,supplier delivery
+EL-102,in,190,2026-11-01T05:06:00Z,initial stock
+GD-106,in,15,2026-11-09T23:33:00Z,"return, undamaged"
+SF-101,out,30,2026-11-04T16:11:00Z,web order
+EL-102,out,23,2026-11-03T12:48:00Z,store sale
+PT-102,out,,2026-11-10T00:00:00Z,missing quantity
+GD-102,OUT,38,2026-11-12T04:36:00Z,clearance
+PT-102,out,9,2026-11-19T05:55:00Z,"bulk order, invoiced"
+GD-102,out,35,2026-11-04T22:16:00Z,"bulk order, invoiced"
+TL-102,out,5,2026-11-09T13:19:00Z,store sale
+GD-106,in,71,2026-11-01T07:47:00Z,initial stock
+ZZ-999,in,10,2026-11-10T00:00:00Z,unknown product
+TL-108,out,22,2026-11-08T01:23:00Z,"bulk order, invoiced"
+GD-106,out,5,2026-11-12T04:02:00Z,"bulk order, invoiced"
+GD-105,out,21,2026-11-04T23:00:00Z,store sale
+GD-107,in,166,2026-11-01T07:07:00Z,initial stock
+EL-102,transfer,6,2026-11-10T00:00:00Z,moved to store 2
+EL-106,out,4,2026-11-05T03:56:00Z,"bulk order, invoiced"
+PT-106,out,2,2026-11-16T15:36:00Z,web order
+PT-104,in,196,2026-11-01T04:35:00Z,initial stock
+PT-107,out,5,2026-11-09T11:41:00Z,web order
+PT-106,out,25,2026-11-10T17:06:00Z,store sale
+SF-101,out,1,2026-11-08T10:06:00Z,web order
+EL-101,in,39,2026-11-01T18:31:00Z,restock
+PT-102,in,16,2026-11-10T00:29:00Z,supplier delivery
+EL-105,out,10,2026-11-03T03:26:00Z,web order
+SF-103,adjust,-3,2026-11-07T16:53:00Z,stock count correction
+EL-104,in,18,2026-11-03T09:09:00Z,restock
+SF-103,out,20,2026-11-02T15:57:00Z,web order
+TL-105,in,23,2026-11-13T11:11:00Z,supplier delivery
+GD-105,out,35,2026-11-03T10:33:00Z,web order
+GD-107,adjust,-3,2026-11-16T07:26:00Z,stock count correction
+GD-107,out,24,2026-11-14T09:36:00Z,web order
+PT-101,adjust,1,2026-11-03T05:36:00Z,stock count correction
+PT-104,in,41,2026-11-11T14:28:00Z,restock
+SF-105,in,61,2026-11-01T01:19:00Z,initial stock
+GD-104,transfer,4,2026-11-10T00:00:00Z,moved to store 2
+PT-104,in,25,2026-11-02T13:40:00Z,"return, undamaged"
+SF-103,in,-,2026-11-10T00:00:00Z,bad quantity
+PT-106,in,18,2026-11-18T08:27:00Z,restock
+PT-103,adjust,-1,2026-11-09T02:19:00Z,stock count correction
+TL-108,in,56,2026-11-05T04:47:00Z,supplier delivery
+EL-102,out,11,2026-11-06T08:14:00Z,"bulk order, invoiced"
+TL-107,out,12,2026-11-08T23:58:00Z,web order
+GD-107,in,58,2026-11-09T06:40:00Z,supplier delivery
+SF-106,adjust,1,2026-11-03T01:17:00Z,stock count correction
+GD-103,in,65,2026-11-01T08:56:00Z,initial stock
+SF-101,out,1,2026-11-14T01:23:00Z,"bulk order, invoiced"
+GD-102,out,6,2026-11-05T09:17:00Z,store sale
+TL-103,out,1,2026-11-10T06:58:00Z,web order
+TL-102,out,32,2026-11-05T00:29:00Z,"bulk order, invoiced"
+TL-108,in,49,2026-11-14T09:26:00Z,"return, undamaged"
+GD-103,in,22,2026-11-19T23:01:00Z,"return, undamaged"
+SF-101,adjust,0,2026-11-10T00:00:00Z,zero adjust
+TL-102,out,2,2026-11-09T05:54:00Z,store sale
+EL-103,out,14,2026-11-07T06:23:00Z,"bulk order, invoiced"
+EL-107,out,14,2026-11-02T13:42:00Z,store sale
+TL-103,out,12,2026-11-10T03:03:00Z,web order
+EL-102,in,42,2026-11-14T07:29:00Z,restock
+PT-105,out,5,2026-11-20T12:43:00Z,"bulk order, invoiced"
+GD-107,in,35,2026-11-15T17:42:00Z,"return, undamaged"
+TL-104,in,151,2026-11-01T08:56:00Z,initial stock
+TL-104,out,6,2026-11-06T22:55:00Z,"bulk order, invoiced"
+GD-107,out,40,2026-11-04T01:28:00Z,web order
+TL-103,in,48,2026-11-05T05:22:00Z,restock
+SF-102,in,198,2026-11-01T08:08:00Z,initial stock
+TL-104,in,25,2026-11-10T06:55:00Z,"return, undamaged"
+PT-103,in,41,2026-11-21T08:16:00Z,restock
+PT-107,in,47,2026-11-03T20:01:00Z,supplier delivery
+SF-103,in,26,2026-11-13T14:21:00Z,restock
+SF-101,out,6,2026-11-10T11:06:00Z,store sale
+TL-101,out,1,2026-11-02T22:03:00Z,"bulk order, invoiced"
+EL-103,out,11,2026-11-09T04:55:00Z,"bulk order, invoiced"
+PT-102,out,16,2026-11-04T13:53:00Z,web order
+EL-105,out,32,2026-11-06T23:18:00Z,web order
+GD-104,in,197,2026-11-01T06:35:00Z,initial stock
+SF-103,out,22,2026-11-10T15:51:00Z,store sale
+TL-102,in,57,2026-11-14T10:43:00Z,restock
+SF-102,out,30,2026-11-02T08:39:00Z,"bulk order, invoiced"
+GD-103,out,4,2026-11-09T12:33:00Z,"bulk order, invoiced"
+PT-104,out,33,2026-11-04T21:59:00Z,"bulk order, invoiced"
+EL-104,in,11,2026-11-09T22:52:00Z,"return, undamaged"
+PT-101,in,49,2026-11-01T03:50:00Z,initial stock
+TL-107,in,181,2026-11-01T08:07:00Z,initial stock
+TL-105,in,100,2026-11-01T08:45:00Z,initial stock
+TL-108,OUT,9,2026-11-11T13:27:00Z,web order
+EL-101,out,12,2026-11-07T01:09:00Z,"bulk order, invoiced"
+SF-107,out,31,2026-11-03T06:24:00Z,store sale
+PT-105,in,5,2026-11-13T10:11:00Z,restock
+PT-102,out,2,2026-11-18T11:05:00Z,web order
+TL-102,out,17,2026-11-07T06:40:00Z,"bulk order, invoiced"
+EL-103,in,21,2026-11-17T00:39:00Z,restock
+EL-106,out,31,2026-11-03T14:10:00Z,web order
+PT-104,out,39,2026-11-15T08:54:00Z,web order
+SF-102,out,18,2026-11-02T11:57:00Z,store sale
+PT-105,adjust,-2,2026-11-11T22:46:00Z,stock count correction
+GD-101,out,19,2026-11-13T06:10:00Z,web order
+SF-101,out,7,2026-11-03T06:49:00Z,"bulk order, invoiced"
+PT-101,out,35,2026-11-07T19:06:00Z,store sale
+SF-101,in,64,2026-11-01T09:11:00Z,initial stock
+PT-107,out,31,2026-11-21T12:00:00Z,web order
+PT-101,out,15,2026-11-01T18:13:00Z,store sale
+SF-107,in,30,2026-11-08T19:16:00Z,supplier delivery
+PT-103,in,158,2026-11-01T02:40:00Z,initial stock
+TL-103,in,-5,2026-11-10T00:00:00Z,negative in
+TL-106,out,6,2026-11-07T12:42:00Z,web order
+EL-999,adjust,1,2026-11-10T00:00:00Z,
+SF-105,in,46,2026-11-13T11:54:00Z,"return, undamaged"
+EL-102,out,14,2026-11-02T04:58:00Z,web order
+SF-107,in,49,2026-11-12T10:56:00Z,"return, undamaged"
+GD-106,out,1,2026-11-08T23:16:00Z,"bulk order, invoiced"
+SF-107,Out,6,2026-11-12T05:35:00Z,"bulk order, invoiced"
+GD-102,out,40,2026-11-08T20:09:00Z,web order
+PT-101,out,11,2026-11-05T22:38:00Z,web order
+EL-107,out,20,2026-11-11T02:57:00Z,store sale
+GD-104,out,16,2026-11-05T20:23:00Z,store sale
+EL-102,out,162,2026-11-14T15:49:00Z,clearance
+TL-107,out,30,2026-11-10T20:26:00Z,store sale
+EL-101,in,12,2026-11-12T01:48:00Z,restock
+EL-101,out,8,2026-11-17T17:48:00Z,web order
+TL-102,in,16,2026-11-08T09:46:00Z,restock
+EL-103,in,49,2026-11-14T07:58:00Z,supplier delivery
+TL-105,in,34,2026-11-15T19:52:00Z,restock
+GD-102,out,5,2026-11-08T00:29:00Z,store sale
+PT-106,out,18,2026-11-03T12:44:00Z,web order
+GD-105,in,31,2026-11-08T11:03:00Z,restock
+EL-106,out,6,2026-11-08T21:37:00Z,web order
+SF-101,adjust,1,2026-11-13T03:35:00Z,stock count correction
+SF-103,adjust,1,2026-11-06T17:55:00Z,stock count correction
+PT-103,out,34,2026-11-07T00:08:00Z,"bulk order, invoiced"
+SF-107,in,13,2026-11-08T10:43:00Z,restock
+SF-105,in,34,2026-11-03T19:05:00Z,supplier delivery
+SF-102,adjust,-1,2026-11-12T21:52:00Z,stock count correction
+TL-106,out,6,2026-11-03T19:58:00Z,store sale
+PT-106,out,32,2026-11-14T14:51:00Z,store sale

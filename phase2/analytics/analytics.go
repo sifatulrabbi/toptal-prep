@@ -1,0 +1,210 @@
+package main
+
+import (
+	"cmp"
+	"encoding/json"
+	"log"
+	"os"
+	"slices"
+	"strings"
+	"time"
+)
+
+/*
+{
+  "id": "ORD-00042",
+  "customer": {"id": "C-017", "name": "Lena Fischer", "country": "DE"},
+  "status": "completed",
+  "created_at": "2026-08-14T09:21:07+01:00",
+  "items": [{"sku": "SKU-104", "name": "Monitor stand", "qty": 2, "unit_price_cents": 4599}],
+  "shipping_cents": 499,
+  "coupon": null
+}
+*/
+
+var Data []Order
+
+type Order struct {
+	ID            string      `json:"id"`
+	Status        string      `json:"status"`
+	ShippingCents int         `json:"shipping_cents"`
+	Coupon        *string     `json:"coupon"`
+	Customer      Customer    `json:"customer"`
+	Items         []OrderItem `json:"items"`
+	CreatedAt     time.Time   `json:"created_at"`
+}
+
+type Customer struct {
+	ID      string `json:"id"`
+	Name    string `json:"name"`
+	Country string `json:"country"`
+}
+
+type OrderItem struct {
+	SKU            string `json:"sku"`
+	Name           string `json:"name"`
+	Quantity       int    `json:"qty"`
+	UnitPriceCents int    `json:"unit_price_cents"`
+}
+
+type Report struct {
+	Summary        Summary          `json:"summary"`
+	TopCustomers   []TopCustomer    `json:"top_customers"`
+	MonthlyRevenue []MonthlyRevenue `json:"monthly_revenue"`
+	TopSKUs        []TopSKU         `json:"top_skus"`
+	RepeatBuyers   []RepeatBuyer    `json:"repeat_buyers"`
+}
+
+type Summary struct {
+	Orders            int            `json:"orders"`
+	DuplicatesRemoved int            `json:"duplicates_removed"`
+	ByStatus          map[string]int `json:"by_status"`
+}
+
+type TopCustomer struct {
+	CustomerID   string `json:"customer_id"`
+	Name         string `json:"name"`
+	Orders       int    `json:"orders"`
+	RevenueCents int    `json:"revenue_cents"`
+}
+
+type MonthlyRevenue struct {
+	Month        string `json:"month"`
+	Orders       int    `json:"orders"`
+	RevenueCents int    `json:"revenue_cents"`
+}
+
+type TopSKU struct {
+	SKU          string `json:"sku"`
+	Name         string `json:"name"`
+	Units        int    `json:"units"`
+	RevenueCents int    `json:"revenue_cents"`
+}
+
+type RepeatBuyer struct {
+	CustomerID       string `json:"customer_id"`
+	Name             string `json:"name"`
+	CompletedOrders  int    `json:"completed_orders"`
+	ShortestGapHours int    `json:"shortest_gap_hours"`
+}
+
+func main() {
+	LoadData()
+
+	data := Data[:0]
+	seen := map[string]bool{}
+	for _, o := range Data {
+		id := strings.ToUpper(strings.TrimSpace(o.ID))
+		if _, ok := seen[id]; ok {
+			continue
+		}
+		seen[id] = true
+		data = append(data, o)
+	}
+	duplicates := len(Data) - len(data)
+	Data = data
+
+	var report Report
+
+	report.Summary = Summary{
+		Orders:            len(Data),
+		DuplicatesRemoved: duplicates,
+		ByStatus:          map[string]int{},
+	}
+
+	customerRevenueMap := map[string]*TopCustomer{}
+	ordersByMonth := map[string]*MonthlyRevenue{}
+	topSKUs := map[string]*TopSKU{}
+
+	for _, o := range Data {
+		// order grouping by status
+		status := strings.TrimSpace(strings.ToLower(o.Status))
+		report.Summary.ByStatus[status]++
+		o.Status = status
+
+		if status != "completed" {
+			continue
+		}
+
+		orderRevenue := 0
+
+		// top SKUs
+		for _, item := range o.Items {
+			itemRevenue := (item.UnitPriceCents * item.Quantity)
+			orderRevenue += itemRevenue
+
+			item.SKU = strings.ToUpper(strings.TrimSpace(item.SKU))
+			if _, ok := topSKUs[item.SKU]; !ok {
+				topSKUs[item.SKU] = &TopSKU{item.SKU, item.Name, 0, 0}
+			}
+			topSKUs[item.SKU].Units += item.Quantity
+			topSKUs[item.SKU].RevenueCents += itemRevenue
+		}
+
+		// top buyers and repeated buyers
+		o.Customer.ID = strings.ToUpper(strings.TrimSpace(o.Customer.ID))
+		if _, ok := customerRevenueMap[o.Customer.ID]; !ok {
+			customerRevenueMap[o.Customer.ID] = &TopCustomer{o.Customer.ID, o.Customer.Name, 0, 0}
+		}
+		customerRevenueMap[o.Customer.ID].Orders++
+		customerRevenueMap[o.Customer.ID].RevenueCents += orderRevenue
+
+		// orders by month -- monthly revenue
+		month := o.CreatedAt.Format("2006-01")
+		if _, ok := ordersByMonth[month]; !ok {
+			ordersByMonth[month] = &MonthlyRevenue{month, 0, 0}
+		}
+		ordersByMonth[month].RevenueCents += orderRevenue
+		ordersByMonth[month].Orders++
+
+	}
+
+	for _, v := range customerRevenueMap {
+		report.TopCustomers = append(report.TopCustomers, *v)
+		if v.Orders >= 2 {
+			report.RepeatBuyers = append(report.RepeatBuyers,
+				RepeatBuyer{v.CustomerID, v.Name, v.Orders, 0})
+		}
+	}
+	slices.SortFunc(report.TopCustomers, func(a, b TopCustomer) int {
+		return cmp.Compare(b.RevenueCents, a.RevenueCents)
+	})
+	report.TopCustomers = report.TopCustomers[:10] // WARN: could fail
+
+	slices.SortFunc(report.RepeatBuyers, func(a, b RepeatBuyer) int {
+		return strings.Compare(a.CustomerID, b.CustomerID)
+	})
+	// TODO: `repeat_buyers[n].shortest_gap_hours` is not implemented
+
+	for _, v := range ordersByMonth {
+		report.MonthlyRevenue = append(report.MonthlyRevenue, *v)
+	}
+	slices.SortFunc(report.MonthlyRevenue, func(a, b MonthlyRevenue) int {
+		return strings.Compare(a.Month, b.Month)
+	})
+
+	for _, v := range topSKUs {
+		report.TopSKUs = append(report.TopSKUs, *v)
+	}
+	slices.SortFunc(report.TopSKUs, func(a, b TopSKU) int {
+		return cmp.Compare(b.Units, a.Units)
+	})
+	report.TopSKUs = report.TopSKUs[:5]
+
+	// report export
+	b, err := json.Marshal(report)
+	checkAndFail(err, "Failed to marshal report data!")
+	checkAndFail(os.WriteFile("./reports.json", b, 0o644))
+}
+
+func LoadData() {
+	f, err := os.ReadFile("p1-orders/orders.json")
+	checkAndFail(err, "Failed to load the data file")
+	checkAndFail(json.Unmarshal(f, &Data))
+}
+
+func checkAndFail(e error, messages ...string) {
+	if e != nil {
+		log.Fatalln(messages, e)
+	}
+}
